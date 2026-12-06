@@ -1,0 +1,60 @@
+2026-12-05 20:13:56 WARNING АКТИВНАЯ ПРОВЕРКА: будут отправлены реальные GET/POST-запросы. Используйте только с разрешения владельца и на тестовых данных.
+2026-12-05 20:13:56 INFO    Старт обхода: https://vkvideo.ru/ (глубина=3, страниц=50)
+2026-12-05 20:13:56 INFO    Стартовых URL: 1
+2026-12-05 20:13:57 INFO    robots.txt загружен: https://vkvideo.ru/robots.txt
+2026-12-05 20:13:58 INFO    Страница 1: https://vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:13:58 INFO    Страница 2: https://vkvideo.ru/badbrowser.php [200] text/html; charset=windows-1251
+2026-12-05 20:13:58 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome (value: absolute URL)
+2026-12-05 20:13:58 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex (value: absolute URL)
+2026-12-05 20:13:58 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera (value: absolute URL)
+2026-12-05 20:13:58 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox (value: absolute URL)
+2026-12-05 20:13:58 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome
+2026-12-05 20:13:58 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex
+2026-12-05 20:13:58 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera
+2026-12-05 20:13:58 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox
+2026-12-05 20:13:58 INFO    Обход завершён: страниц=2, кандидатов=4
+2026-12-05 20:13:58 INFO    Baseline-запросы: 4 (кандидатов: 4)
+2026-12-05 20:13:59 INFO    Активная проверка canary=https://hvmgohfpobuoqxwebnxmadvwi5srnswnc.oast.fun
+2026-12-05 20:14:00 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome param=to -> status=302 verdict=NO_EVIDENCE
+2026-12-05 20:14:00 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex param=to -> status=302 verdict=STATUS_CHANGED
+2026-12-05 20:14:00 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera param=to -> status=302 verdict=NO_EVIDENCE
+2026-12-05 20:14:00 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox param=to -> status=302 verdict=STATUS_CHANGED
+2026-12-05 20:14:00 INFO    Отчёт записан: report.json
+2026-12-05 20:17:45 WARNING АКТИВНАЯ ПРОВЕРКА: будут отправлены реальные GET/POST-запросы. Используйте только с разрешения владельца и на тестовых данных.
+2026-12-05 20:17:45 INFO    Старт обхода: https://vkvideo.ru/ (глубина=3, страниц=50)
+2026-12-05 20:17:45 INFO    Стартовых URL: 1
+2026-12-05 20:17:46 INFO    robots.txt загружен: https://vkvideo.ru/robots.txt
+2026-12-05 20:17:47 INFO    Страница 1: https://vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:17:48 INFO    Страница 2: https://vkvideo.ru/badbrowser.php [200] text/html; charset=windows-1251
+2026-12-05 20:17:48 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome (value: absolute URL)
+2026-12-05 20:17:48 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox (value: absolute URL)
+2026-12-05 20:17:48 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex (value: absolute URL)
+2026-12-05 20:17:48 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera (value: absolute URL)
+2026-12-05 20:17:48 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome
+2026-12-05 20:17:48 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox
+2026-12-05 20:17:48 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex
+2026-12-05 20:17:48 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera
+2026-12-05 20:17:48 INFO    Обход завершён: страниц=2, кандидатов=4
+2026-12-05 20:17:48 INFO    Baseline-запросы: 4 (кандидатов: 4)
+2026-12-05 20:17:49 INFO    Активная проверка canary=https://hvmgohfpobuoqxwebnxmadvwi5srnswnc.oast.fun
+2026-12-05 20:17:50 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome param=to -> status=302 verdict=NO_EVIDENCE
+2026-12-05 20:17:50 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox param=to -> status=302 verdict=STATUS_CHANGED
+2026-12-05 20:17:50 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex param=to -> status=302 verdict=NO_EVIDENCE
+2026-12-05 20:17:50 INFO    TEST [GET] query https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera param=to -> status=302 verdict=STATUS_CHANGED
+2026-12-05 20:17:50 INFO    Отчёт записан: report.json
+2026-12-05 20:20:24 WARNING АКТИВНАЯ ПРОВЕРКА: будут отправлены реальные GET/POST-запросы. Используйте только с разрешения владельца и на тестовых данных.
+2026-12-05 20:20:24 INFO    Старт обхода: https://mc.yandex.ru/ (глубина=3, страниц=50)
+2026-12-05 20:20:24 INFO    Стартовых URL: 1
+2026-12-05 20:20:24 INFO    robots.txt загружен: https://mc.yandex.ru/robots.txt
+2026-12-05 20:20:24 INFO    robots.txt запрещает: https://mc.yandex.ru/
+2026-12-05 20:20:24 INFO    Обход завершён: страниц=0, кандидатов=0
+2026-12-05 20:20:24 WARNING Нет кандидатов для активной проверки.
+2026-12-05 20:20:24 INFO    Отчёт записан: report.json
+2026-12-05 20:20:42 WARNING АКТИВНАЯ ПРОВЕРКА: будут отправлены реальные GET/POST-запросы. Используйте только с разрешения владельца и на тестовых данных.
+2026-12-05 20:20:42 INFO    Старт обхода: https://yandex.ru/ (глубина=3, страниц=50)
+2026-12-05 20:20:42 INFO    Стартовых URL: 1
+2026-12-05 20:20:42 INFO    robots.txt загружен: https://yandex.ru/robots.txt
+2026-12-05 20:20:42 INFO    robots.txt запрещает: https://yandex.ru/
+2026-12-05 20:20:42 INFO    Обход завершён: страниц=0, кандидатов=0
+2026-12-05 20:20:42 WARNING Нет кандидатов для активной проверки.
+2026-12-05 20:20:42 INFO    Отчёт записан: report.json

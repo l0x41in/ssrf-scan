@@ -1,0 +1,126 @@
+2026-12-05 19:34:36 INFO    robots.txt загружен: https://htmlbook.ru/robots.txt
+2026-12-05 19:34:36 INFO    Старт обхода: https://htmlbook.ru/ (глубина=3, страниц=50)
+2026-12-05 19:34:36 INFO    Страница 1: https://htmlbook.ru/ [200] text/html; charset=utf-8
+2026-12-05 19:34:37 INFO    Страница 2: https://htmlbook.ru/content [200] text/html; charset=utf-8
+2026-12-05 19:34:37 INFO    Страница 3: https://htmlbook.ru/blog [200] text/html; charset=utf-8
+2026-12-05 19:34:38 INFO    Страница 4: https://htmlbook.ru/practical [200] text/html; charset=utf-8
+2026-12-05 19:34:38 INFO    Страница 5: https://htmlbook.ru/samhtml [200] text/html; charset=utf-8
+2026-12-05 19:34:39 INFO    Страница 6: https://htmlbook.ru/html [200] text/html; charset=utf-8
+2026-12-05 19:34:39 INFO    Страница 7: https://htmlbook.ru/xhtml [200] text/html; charset=utf-8
+2026-12-05 19:34:39 INFO    Страница 8: https://htmlbook.ru/html5 [200] text/html; charset=utf-8
+2026-12-05 19:34:40 INFO    Страница 9: https://htmlbook.ru/samcss [200] text/html; charset=utf-8
+2026-12-05 19:34:40 INFO    Страница 10: https://htmlbook.ru/css [200] text/html; charset=utf-8
+2026-12-05 19:34:40 INFO    Страница 11: https://htmlbook.ru/faq [200] text/html; charset=utf-8
+2026-12-05 19:34:41 INFO    Страница 12: https://htmlbook.ru/css3 [200] text/html; charset=utf-8
+2026-12-05 19:34:41 INFO    Страница 13: https://htmlbook.ru/samlayout [200] text/html; charset=utf-8
+2026-12-05 19:34:42 INFO    Страница 14: https://htmlbook.ru/layout [200] text/html; charset=utf-8
+2026-12-05 19:34:42 INFO    Страница 15: https://htmlbook.ru/webserver [200] text/html; charset=utf-8
+2026-12-05 19:34:42 INFO    Страница 16: https://htmlbook.ru/html/valid [200] text/html; charset=utf-8
+2026-12-05 19:34:43 INFO    Страница 17: https://htmlbook.ru/html/%21-- [200] text/html; charset=utf-8
+2026-12-05 19:34:43 INFO    Страница 18: https://htmlbook.ru/html/%21doctype [200] text/html; charset=utf-8
+2026-12-05 19:34:43 INFO    Страница 19: https://htmlbook.ru/html/a [200] text/html; charset=utf-8
+2026-12-05 19:34:44 INFO    Страница 20: https://htmlbook.ru/html/abbr [200] text/html; charset=utf-8
+2026-12-05 19:34:44 INFO    Страница 21: https://htmlbook.ru/html/acronym [200] text/html; charset=utf-8
+2026-12-05 19:34:45 INFO    Страница 22: https://htmlbook.ru/html/address [200] text/html; charset=utf-8
+2026-12-05 19:34:45 INFO    Страница 23: https://htmlbook.ru/html/applet [200] text/html; charset=utf-8
+2026-12-05 19:34:45 INFO    Страница 24: https://htmlbook.ru/html/area [200] text/html; charset=utf-8
+2026-12-05 19:34:46 INFO    Страница 25: https://htmlbook.ru/html/article [200] text/html; charset=utf-8
+2026-12-05 19:34:46 INFO    Страница 26: https://htmlbook.ru/html/aside [200] text/html; charset=utf-8
+2026-12-05 19:34:47 INFO    Страница 27: https://htmlbook.ru/html/audio [200] text/html; charset=utf-8
+2026-12-05 19:34:47 INFO    Страница 28: https://htmlbook.ru/html/b [200] text/html; charset=utf-8
+2026-12-05 19:34:47 INFO    Страница 29: https://htmlbook.ru/html/base [200] text/html; charset=utf-8
+2026-12-05 19:34:48 INFO    Страница 30: https://htmlbook.ru/html/basefont [200] text/html; charset=utf-8
+2026-12-05 19:34:48 INFO    Страница 31: https://htmlbook.ru/html/bdi [200] text/html; charset=utf-8
+2026-12-05 19:34:48 INFO    Страница 32: https://htmlbook.ru/html/bdo [200] text/html; charset=utf-8
+2026-12-05 19:34:49 INFO    Страница 33: https://htmlbook.ru/html/bgsound [200] text/html; charset=utf-8
+2026-12-05 19:34:49 INFO    Страница 34: https://htmlbook.ru/html/big [200] text/html; charset=utf-8
+2026-12-05 19:34:50 INFO    Страница 35: https://htmlbook.ru/html/blink [200] text/html; charset=utf-8
+2026-12-05 19:34:50 INFO    Страница 36: https://htmlbook.ru/html/blockquote [200] text/html; charset=utf-8
+2026-12-05 19:34:50 INFO    Страница 37: https://htmlbook.ru/html/body [200] text/html; charset=utf-8
+2026-12-05 19:34:51 INFO    Страница 38: https://htmlbook.ru/html/br [200] text/html; charset=utf-8
+2026-12-05 19:34:51 INFO    Страница 39: https://htmlbook.ru/html/button [200] text/html; charset=utf-8
+2026-12-05 19:34:52 INFO    Страница 40: https://htmlbook.ru/html/canvas [200] text/html; charset=utf-8
+2026-12-05 19:34:52 INFO    Страница 41: https://htmlbook.ru/html/caption [200] text/html; charset=utf-8
+2026-12-05 19:34:52 INFO    Страница 42: https://htmlbook.ru/html/center [200] text/html; charset=utf-8
+2026-12-05 19:34:53 INFO    Страница 43: https://htmlbook.ru/html/cite [200] text/html; charset=utf-8
+2026-12-05 19:34:53 INFO    Страница 44: https://htmlbook.ru/html/code [200] text/html; charset=utf-8
+2026-12-05 19:34:54 INFO    Страница 45: https://htmlbook.ru/html/col [200] text/html; charset=utf-8
+2026-12-05 19:34:54 INFO    Страница 46: https://htmlbook.ru/html/colgroup [200] text/html; charset=utf-8
+2026-12-05 19:34:55 INFO    Страница 47: https://htmlbook.ru/html/command [200] text/html; charset=utf-8
+2026-12-05 19:34:55 INFO    Страница 48: https://htmlbook.ru/html/comment [200] text/html; charset=utf-8
+2026-12-05 19:34:55 INFO    Страница 49: https://htmlbook.ru/html/datalist [200] text/html; charset=utf-8
+2026-12-05 19:34:56 INFO    Страница 50: https://htmlbook.ru/html/dd [200] text/html; charset=utf-8
+2026-12-05 19:34:56 INFO    Обход завершён: страниц=50, кандидатов=0
+2026-12-05 19:34:56 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 19:36:32 INFO    robots.txt загружен: https://vk.com/robots.txt
+2026-12-05 19:36:32 INFO    Старт обхода: https://vk.com/ (глубина=3, страниц=50)
+2026-12-05 19:36:38 INFO    Страница 1: https://m.vk.com/ [200] text/html; charset=utf-8
+2026-12-05 19:36:38 INFO    Обход завершён: страниц=1, кандидатов=0
+2026-12-05 19:36:38 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 19:37:07 INFO    robots.txt загружен: https://vkvd680.okcdn.ru/robots.txt
+2026-12-05 19:37:07 INFO    Старт обхода: https://vkvd680.okcdn.ru/ (глубина=3, страниц=50)
+2026-12-05 19:37:07 INFO    robots.txt запрещает: https://vkvd680.okcdn.ru/
+2026-12-05 19:37:07 INFO    Обход завершён: страниц=0, кандидатов=0
+2026-12-05 19:37:07 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 19:37:44 INFO    robots.txt недоступен (404), считаем сайт открытым
+2026-12-05 19:37:44 INFO    Старт обхода: https://okcdn.ru/ (глубина=3, страниц=50)
+2026-12-05 19:37:44 INFO    Страница 1: https://st.okcdn.ru/ [403] text/html; charset=utf-8
+2026-12-05 19:37:44 INFO    Обход завершён: страниц=1, кандидатов=0
+2026-12-05 19:37:44 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 19:45:06 INFO    Старт обхода: https://okcdn.ru/ (глубина=3, страниц=50)
+2026-12-05 19:45:06 INFO    Стартовых URL: 1
+2026-12-05 19:45:07 INFO    robots.txt недоступен (404): https://okcdn.ru/robots.txt
+2026-12-05 19:45:08 INFO    Страница 1: https://st.okcdn.ru/ [403] text/html; charset=utf-8
+2026-12-05 19:45:08 INFO    Обход завершён: страниц=1, кандидатов=0
+2026-12-05 19:45:08 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 19:52:46 INFO    Старт обхода: https://okcdn.ru/ (глубина=3, страниц=50)
+2026-12-05 19:52:46 INFO    crt.sh: поиск поддоменов *.okcdn.ru
+2026-12-05 19:53:01 WARNING crt.sh: найдены только wildcard-сертификаты (*.mycdn.me, *.okcdn.ru), конкретные имена поддоменов из них не извлекаются. Добавьте известные хосты через --seed или используйте DNS-словарь.
+2026-12-05 19:53:01 INFO    crt.sh: найдено поддоменов: 1
+2026-12-05 19:53:01 INFO    Стартовых URL: 1
+2026-12-05 19:53:02 INFO    robots.txt недоступен (404): https://okcdn.ru/robots.txt
+2026-12-05 19:53:02 INFO    Страница 1: https://st.okcdn.ru/ [403] text/html; charset=utf-8
+2026-12-05 19:53:02 INFO    Обход завершён: страниц=1, кандидатов=0
+2026-12-05 19:53:02 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 20:01:06 INFO    Старт обхода: https://vkvideo.ru/ (глубина=3, страниц=50)
+2026-12-05 20:01:06 INFO    crt.sh: поиск поддоменов *.vkvideo.ru
+2026-12-05 20:01:19 WARNING crt.sh вернул HTTP 502 для vkvideo.ru
+2026-12-05 20:01:19 WARNING crt.sh: поддомены для vkvideo.ru не найдены
+2026-12-05 20:01:19 INFO    crt.sh: найдено поддоменов: 0
+2026-12-05 20:01:19 INFO    Стартовых URL: 1
+2026-12-05 20:01:20 INFO    robots.txt загружен: https://vkvideo.ru/robots.txt
+2026-12-05 20:01:21 INFO    Страница 1: https://vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:01:22 INFO    Страница 2: https://vkvideo.ru/badbrowser.php [200] text/html; charset=windows-1251
+2026-12-05 20:01:22 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome (value: absolute URL)
+2026-12-05 20:01:22 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox (value: absolute URL)
+2026-12-05 20:01:22 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera (value: absolute URL)
+2026-12-05 20:01:22 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex (value: absolute URL)
+2026-12-05 20:01:22 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome
+2026-12-05 20:01:22 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox
+2026-12-05 20:01:22 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera
+2026-12-05 20:01:22 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex
+2026-12-05 20:01:23 INFO    robots.txt загружен: https://m.vkvideo.ru/robots.txt
+2026-12-05 20:01:23 INFO    Страница 3: https://m.vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:01:23 INFO    Обход завершён: страниц=3, кандидатов=4
+2026-12-05 20:01:23 INFO    Отчёт записан: urlscan-report.json
+2026-12-05 20:06:56 INFO    Старт обхода: https://vkvideo.ru/ (глубина=3, страниц=50)
+2026-12-05 20:06:56 INFO    crt.sh: поиск поддоменов *.vkvideo.ru
+2026-12-05 20:07:06 WARNING crt.sh вернул HTTP 404 для vkvideo.ru
+2026-12-05 20:07:06 WARNING crt.sh: поддомены для vkvideo.ru не найдены
+2026-12-05 20:07:06 INFO    crt.sh: найдено поддоменов: 0
+2026-12-05 20:07:06 INFO    Стартовых URL: 1
+2026-12-05 20:07:06 INFO    robots.txt загружен: https://vkvideo.ru/robots.txt
+2026-12-05 20:07:07 INFO    Страница 1: https://vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:07:08 INFO    Страница 2: https://vkvideo.ru/badbrowser.php [200] text/html; charset=windows-1251
+2026-12-05 20:07:08 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome (value: absolute URL)
+2026-12-05 20:07:08 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera (value: absolute URL)
+2026-12-05 20:07:08 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox (value: absolute URL)
+2026-12-05 20:07:08 INFO    Кандидат [GET query] param=to url=https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex (value: absolute URL)
+2026-12-05 20:07:08 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome
+2026-12-05 20:07:08 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera
+2026-12-05 20:07:08 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox
+2026-12-05 20:07:08 INFO    robots.txt запрещает: https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex
+2026-12-05 20:07:08 INFO    robots.txt загружен: https://m.vkvideo.ru/robots.txt
+2026-12-05 20:07:09 INFO    Страница 3: https://m.vkvideo.ru/ [200] text/html; charset=utf-8
+2026-12-05 20:07:09 INFO    Обход завершён: страниц=3, кандидатов=4
+2026-12-05 20:07:09 INFO    Отчёт записан: urlscan-report.json

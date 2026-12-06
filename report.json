@@ -1,0 +1,30 @@
+{
+  "tool": "urlscan.py",
+  "version": "1.0.0",
+  "target": "https://yandex.ru/",
+  "generated_at": "2026-12-05T20:20:42+00:00",
+  "options": {
+    "max_pages": 50,
+    "max_depth": 3,
+    "delay": 0.25,
+    "active": true,
+    "canary": "https://hvmgohfpobuoqxwebnxmadvwi5srnswnc.oast.fun",
+    "marker": null,
+    "parse_scripts": false,
+    "allow_subdomains": false,
+    "subdomain_depth": 0,
+    "discover_subdomains": false,
+    "discover_limit": 1000,
+    "seeds": [],
+    "respect_robots": true
+  },
+  "stats": {
+    "pages_scanned": 0,
+    "candidates": 0,
+    "active_tests": 0,
+    "findings": 0
+  },
+  "candidates": [],
+  "tests": [],
+  "findings": []
+}

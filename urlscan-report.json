@@ -1,0 +1,75 @@
+{
+  "tool": "urlscan.py",
+  "version": "1.0.0",
+  "target": "https://vkvideo.ru/",
+  "generated_at": "2026-12-05T20:07:09+00:00",
+  "options": {
+    "max_pages": 50,
+    "max_depth": 3,
+    "delay": 0.25,
+    "active": false,
+    "canary": null,
+    "marker": null,
+    "parse_scripts": false,
+    "allow_subdomains": false,
+    "subdomain_depth": 1,
+    "discover_subdomains": true,
+    "discover_limit": 1000,
+    "seeds": [],
+    "respect_robots": true
+  },
+  "stats": {
+    "pages_scanned": 3,
+    "candidates": 4,
+    "active_tests": 0,
+    "findings": 0
+  },
+  "candidates": [
+    {
+      "method": "GET",
+      "url": "https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome",
+      "param": "to",
+      "location": "query",
+      "original_value": "https://www.google.com/chrome",
+      "found_on": "https://vkvideo.ru/badbrowser.php",
+      "reason": "value: absolute URL",
+      "data": null,
+      "curl": "curl -i -sS -X GET 'https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.google.com%2Fchrome&badbrowser=chrome'"
+    },
+    {
+      "method": "GET",
+      "url": "https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera",
+      "param": "to",
+      "location": "query",
+      "original_value": "https://www.opera.com",
+      "found_on": "https://vkvideo.ru/badbrowser.php",
+      "reason": "value: absolute URL",
+      "data": null,
+      "curl": "curl -i -sS -X GET 'https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.opera.com&badbrowser=opera'"
+    },
+    {
+      "method": "GET",
+      "url": "https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox",
+      "param": "to",
+      "location": "query",
+      "original_value": "https://www.mozilla.org",
+      "found_on": "https://vkvideo.ru/badbrowser.php",
+      "reason": "value: absolute URL",
+      "data": null,
+      "curl": "curl -i -sS -X GET 'https://vkvideo.ru/away.php?to=https%3A%2F%2Fwww.mozilla.org&badbrowser=firefox'"
+    },
+    {
+      "method": "GET",
+      "url": "https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex",
+      "param": "to",
+      "location": "query",
+      "original_value": "https://browser.yandex.ru/",
+      "found_on": "https://vkvideo.ru/badbrowser.php",
+      "reason": "value: absolute URL",
+      "data": null,
+      "curl": "curl -i -sS -X GET 'https://vkvideo.ru/away.php?to=https%3A%2F%2Fbrowser.yandex.ru%2F&badbrowser=yandex'"
+    }
+  ],
+  "tests": [],
+  "findings": []
+}
